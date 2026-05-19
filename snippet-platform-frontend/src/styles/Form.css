@@ -1,0 +1,4 @@
+/* Legacy aliases — main styles live in Global.css */
+.container.small {
+  max-width: 520px;
+}
