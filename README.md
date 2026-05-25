@@ -1,5 +1,5 @@
 frontend- npm run dev
-backend- npm nodemon index.js
+backend- node index.js
 
 DB_NAME=snippet_db
 DB_USER=root
