@@ -12,7 +12,7 @@ const Stats = () => {
     <div className="page-layout">
       <div className="container">
         <header className="page-header">
-          <h1>Leaderboard</h1>
+          <h1>Top Contributors</h1>
           <p className="lead">Top contributors ranked by snippets shared on the platform.</p>
         </header>
 

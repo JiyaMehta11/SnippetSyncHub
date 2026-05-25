@@ -32,11 +32,11 @@ const Navbar = () => {
               <NavLink to="/add" className={navClass}>
                 New Snippet
               </NavLink>
-              <NavLink to="/profile" className={navClass}>
-                Profile
-              </NavLink>
               <NavLink to="/stats" className={navClass}>
                 Stats
+              </NavLink>
+              <NavLink to="/profile" className={navClass}>
+                Profile
               </NavLink>
             </>
           ) : (
